@@ -19,6 +19,10 @@ Photo booth software for Mac, Windows and the iPad by A&J Solutions, made in Zü
 <td width="50%" valign="top"><img src="docs/print.jpg" alt="The Sharing screen with the finished photo coming out of a slot like a print" width="100%"><h3>The photo comes out like a print</h3><p>On the Sharing screen the finished photo slides out of a slot, and every guest takes it home with one QR code.</p></td>
 <td width="50%" valign="top"><img src="docs/prints.jpg" alt="A photo strip and a photo with its raffle number, made by the booth" width="100%"><h3>Prints and photo strips</h3><p>Single photos, strips and grids in layouts you design, starting from a library of 357 designs.</p></td>
 </tr>
+<tr>
+<td width="50%" valign="top"><img src="docs/settings.jpg" alt="The settings of the booth: tabs with small drawings, boxes with titles, switches, and a preview beside them" width="100%"><h3>Settings that are easy to read</h3><p>Every tab has a small drawing, every box has a title and what can be on or off is a switch, with a preview beside them. Dark or light, whatever the colours of the event are.</p></td>
+<td width="50%" valign="top"><img src="docs/sample.jpg" alt="Choose your fun, with three friends in an evening garden as the sample picture" width="100%"><h3>Samples that look real</h3><p>Without a camera, and in every preview, the booth shows three friends in an evening garden. They change their pose after each photo, so a sample strip looks like a real one.</p></td>
+</tr>
 </table>
 
 ## Get it
