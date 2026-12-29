@@ -8,6 +8,9 @@ Photo booth software for Mac, Windows and the iPad by A&J Solutions, made in Zü
 
 <table>
 <tr>
+<td colspan="2" valign="top"><img src="docs/props-real.jpg" alt="Guests at a party, at a wedding and at a Filipino fiesta hold printed props that look real: heart sunglasses, a top hat, a gold crown, glitter lips, a tiara, gold rings, the sign Just married, a salakot, a jeepney and the sign Mabuhay" width="100%"><h3>New bundles: props that look real</h3><p>Nine more bundles with 115 props, for parties, weddings, a Pinoy fiesta, your church and more. One tap in the Props tab brings them into the booth, without a new version. Print them, cut them out, and hold them up.</p></td>
+</tr>
+<tr>
 <td width="50%" valign="top"><img src="docs/props-to-print.jpg" alt="Pages with photo booth props: glasses, a top hat, a crown, speech bubbles and signs" width="100%"><h3>Props, ready to print</h3><p>More than 500 photo booth props in 96 bundles, for weddings, birthdays, baptisms, church, Christmas and many more. Print them on A4 or A3, or save them as PDF or PNG. Bring in your own props too.</p></td>
 <td width="50%" valign="top"><img src="docs/your-logo.jpg" alt="The Welcome screen and two prints with the logo of the customer, large" width="100%"><h3>Your logo, big</h3><p>Your own logo, or the logo of your client, stands on the Welcome screen, on the prints and in the videos, with every licence and in the free trial. Our mark is one small line in the corner, and with Plus or Business that small place is yours too.</p></td>
 </tr>
