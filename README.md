@@ -1,12 +1,20 @@
-<p align="center"><img src="docs/banner.jpg" alt="A&amp;J Photobooth 3.9: the booth makes a boomerang after every photo, and the guest opens the whole session on the phone" width="100%"></p>
+<p align="center"><img src="docs/banner-3.11.jpg" alt="A&amp;J Photobooth 3.11: your own logo big on every screen and print, and more than 500 photo booth props ready to print" width="100%"></p>
 
 # A&J Photobooth
 
 Photo booth software for Mac, Windows and the iPad by A&J Solutions, made in Zürich. Photos, strips, GIFs, boomerangs, video messages and AI photos, with any camera and any printer. Guests take their photos home by QR code, email, WhatsApp and AirDrop, even when the venue has no internet.
 
-**[Download it free for 14 days](https://www.ajsolutions.it/photo-booth.html)** · **[What is new in 3.9.1](https://github.com/lorduaremyhope/aj-photo-booth/releases/latest)**
+**[Download it free for 14 days](https://www.ajsolutions.it/photo-booth.html)** · **[What is new in 3.11](https://github.com/lorduaremyhope/aj-photo-booth/releases/latest)**
 
 <table>
+<tr>
+<td width="50%" valign="top"><img src="docs/props-to-print.jpg" alt="Pages with photo booth props: glasses, a top hat, a crown, speech bubbles and signs" width="100%"><h3>Props, ready to print</h3><p>More than 500 photo booth props in 96 bundles, for weddings, birthdays, baptisms, church, Christmas and many more. Print them on A4 or A3, or save them as PDF or PNG. Bring in your own props too.</p></td>
+<td width="50%" valign="top"><img src="docs/your-logo.jpg" alt="The Welcome screen and two prints with the logo of the customer, large" width="100%"><h3>Your logo, big</h3><p>Your own logo, or the logo of your client, stands on the Welcome screen, on the prints and in the videos, with every licence and in the free trial. Our mark is one small line in the corner, and with Plus or Business that small place is yours too.</p></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="docs/nine-languages.jpg" alt="Speech bubbles that say Best day ever in nine languages" width="100%"><h3>In nine languages</h3><p>555 sayings in English, German, French, Italian, Spanish, Finnish, Tagalog, Korean and Japanese. Or write your own words on any sign.</p></td>
+<td width="50%" valign="top"><img src="docs/church-props.jpg" alt="Six bundles for the church: church anniversary, I got saved, I got baptized, Amazing grace, Child of God and People of the Bible" width="100%"><h3>17 bundles for the church</h3><p>I got saved, I got baptized, Amazing grace, Child of God, Happy church anniversary, David, Moses, Noah and the whole armour of God.</p></td>
+</tr>
 <tr>
 <td width="50%" valign="top"><img src="docs/session.jpg" alt="Three phones with the page of a session: the photo strip, the boomerang and the single shots" width="100%"><h3>A boomerang after every photo</h3><p>The booth makes it by itself. One QR code opens the whole session on the phone of the guest: the print, the boomerang and every single shot, each with its own Save button.</p></td>
 <td width="50%" valign="top"><img src="docs/gallery.jpg" alt="The gallery of an event in the browser and on a phone" width="100%"><h3>Every event in your own account</h3><p>A&amp;J Foto Moments keeps every event and every session, with a gallery for your clients and a slideshow for any TV. It comes with the licence, and it is open in the free trial too.</p></td>
@@ -35,9 +43,9 @@ Photo booth software for Mac, Windows and the iPad by A&J Solutions, made in Zü
 
 | Your device | Download |
 | --- | --- |
-| Windows and Surface | [AJ Photobooth Setup 3.9.1.exe](https://www.ajsolutions.it/downloads/AJ%20Photobooth%20Setup%203.9.1.exe) |
-| Mac with an Apple chip (M1 or newer) | [AJ Photobooth 3.9.1 Mac Apple Silicon.dmg](https://www.ajsolutions.it/downloads/AJ%20Photobooth%203.9.1%20Mac%20Apple%20Silicon.dmg) |
-| Mac with an Intel chip | [AJ Photobooth 3.9.1 Mac Intel.dmg](https://www.ajsolutions.it/downloads/AJ%20Photobooth%203.9.1%20Mac%20Intel.dmg) |
+| Windows and Surface | [AJ Photobooth Setup 3.11.0.exe](https://www.ajsolutions.it/downloads/AJ%20Photobooth%20Setup%203.11.0.exe) |
+| Mac with an Apple chip (M1 or newer) | [AJ Photobooth 3.11.0 Mac Apple Silicon.dmg](https://www.ajsolutions.it/downloads/AJ%20Photobooth%203.11.0%20Mac%20Apple%20Silicon.dmg) |
+| Mac with an Intel chip | [AJ Photobooth 3.11.0 Mac Intel.dmg](https://www.ajsolutions.it/downloads/AJ%20Photobooth%203.11.0%20Mac%20Intel.dmg) |
 | iPad and iPhone | Nothing to install: open [www.ajsolutions.it/booth](https://www.ajsolutions.it/booth) in Safari |
 
 **The licence** is € 150 a year (CHF 145) or € 30 each month (CHF 28), cancel anytime, for 2 booths. It opens every feature and comes with online sharing by A&J Foto Moments. The order is on [www.ajsolutions.it/photo-booth.html](https://www.ajsolutions.it/photo-booth.html).
