@@ -1,26 +1,35 @@
-<p align="center"><img src="docs/banner-3.11.jpg" alt="A&amp;J Photobooth 3.11: your own logo big on every screen and print, and more than 500 photo booth props ready to print" width="100%"></p>
+<p align="center"><img src="docs/banner-3.13.jpg" alt="A&amp;J Photobooth 3.13: 226 new ready made looks and prints like a designer made them" width="100%"></p>
 
 # A&J Photobooth
 
-Photo booth software for Mac, Windows and the iPad by A&J Solutions, made in Zürich. Photos, strips, GIFs, boomerangs, video messages and AI photos, with any camera and any printer. Guests take their photos home by QR code, email, WhatsApp and AirDrop, even when the venue has no internet.
+Photo booth software for Mac, Windows, iPad and Android by A&J Solutions, made in Zürich. Photos, strips, GIFs, boomerangs, video messages and AI photos, with any camera and any printer. Guests take their photos home by QR code, email, WhatsApp and AirDrop, even when the venue has no internet.
 
-**[Download it free for 14 days](https://www.ajsolutions.it/photo-booth.html)** · **[What is new in 3.11](https://github.com/lorduaremyhope/aj-photo-booth/releases/latest)**
+**[Download it free for 14 days](https://www.ajsolutions.it/photo-booth.html)** · **[What is new in 3.13](https://github.com/lorduaremyhope/aj-photo-booth/releases/latest)**
 
 <table>
 <tr>
-<td colspan="2" valign="top"><img src="docs/props-real.jpg" alt="Guests at a party, at a wedding and at a Filipino fiesta hold printed props that look real: heart sunglasses, a top hat, a gold crown, glitter lips, a tiara, gold rings, the sign Just married, a salakot, a jeepney and the sign Mabuhay" width="100%"><h3>New bundles: props that look real</h3><p>Nine more bundles with 115 props, for parties, weddings, a Pinoy fiesta, your church and more. One tap in the Props tab brings them into the booth, without a new version. Print them, cut them out, and hold them up.</p></td>
+<td width="50%" valign="top"><img src="docs/looks.jpg" alt="A wall with the Welcome screens of many ready made looks" width="100%"><h3>226 new looks</h3><p>Flowers, silk, marble, gold and candle light that look like real photos, with elegant letters, for 31 kinds of event. One tap sets the screens, the words, the countdown and the print in one style.</p></td>
+<td width="50%" valign="top"><img src="docs/designs.jpg" alt="Prints of the new design library on a table" width="100%"><h3>Almost 4,000 print designs</h3><p>A new design library: 73 layouts for strips, postcards and upright pages, from an arch with roses and a wax seal to a magazine cover, each in many colours.</p></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="docs/props-to-print.jpg" alt="Pages with photo booth props: glasses, a top hat, a crown, speech bubbles and signs" width="100%"><h3>Props, ready to print</h3><p>More than 500 photo booth props in 96 bundles, for weddings, birthdays, baptisms, church, Christmas and many more. Print them on A4 or A3, or save them as PDF or PNG. Bring in your own props too.</p></td>
-<td width="50%" valign="top"><img src="docs/your-logo.jpg" alt="The Welcome screen and two prints with the logo of the customer, large" width="100%"><h3>Your logo, big</h3><p>Your own logo, or the logo of your client, stands on the Welcome screen, on the prints and in the videos, with every licence and in the free trial. Our mark is one small line in the corner, and with Plus or Business that small place is yours too.</p></td>
+<td width="50%" valign="top"><img src="docs/face-props.jpg" alt="Five friends on the booth with different face props: a tiara, birthday glasses, frog eyes, pink party glasses and a red nose" width="100%"><h3>Printed props on the faces</h3><p>More than 300 face props and 88 costumes. The guest picks one on the screen, or touches Surprise, and every friend gets something different.</p></td>
+<td width="50%" valign="top"><img src="docs/countdowns.jpg" alt="Four countdowns: a flip clock, a hologram, an old film and gold foil" width="100%"><h3>17 countdowns, 16 waiting pictures</h3><p>Choose the style of the countdown, of the words Photo 1 of 4 and of the picture that is shown while the photo is made, or bring in your own picture, GIF or video.</p></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="docs/nine-languages.jpg" alt="Speech bubbles that say Best day ever in nine languages" width="100%"><h3>In nine languages</h3><p>555 sayings in English, German, French, Italian, Spanish, Finnish, Tagalog, Korean and Japanese. Or write your own words on any sign.</p></td>
-<td width="50%" valign="top"><img src="docs/church-props.jpg" alt="Six bundles for the church: church anniversary, I got saved, I got baptized, Amazing grace, Child of God and People of the Bible" width="100%"><h3>17 bundles for the church</h3><p>I got saved, I got baptized, Amazing grace, Child of God, Happy church anniversary, David, Moses, Noah and the whole armour of God.</p></td>
+<td width="50%" valign="top"><img src="docs/gif.jpg" alt="A GIF of the photos of two friends, without a frame" width="100%"><h3>A GIF of the photos, by itself</h3><p>After every photo strip the booth makes a GIF of the single photos, without a frame. It waits behind the same QR code as the print.</p></td>
+<td width="50%" valign="top"><img src="docs/thumbs.jpg" alt="The window Before we start: three guests show thumbs up to the camera" width="100%"><h3>Thumbs up to agree</h3><p>Guests raise a hand to start, show thumbs up to agree, and choose their fun with one to five fingers. They stay where they stand.</p></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="docs/session.jpg" alt="Three phones with the page of a session: the photo strip, the boomerang and the single shots" width="100%"><h3>A boomerang after every photo</h3><p>The booth makes it by itself. One QR code opens the whole session on the phone of the guest: the print, the boomerang and every single shot, each with its own Save button.</p></td>
+<td width="50%" valign="top"><img src="docs/your-logo.jpg" alt="The Welcome screen of a wedding on a laptop and three prints, all with the logo of a photo booth business" width="100%"><h3>Your logo in every design</h3><p>Your own logo, or the logo of your client, has its own place on the Welcome screen of every look and in every print of the library. Our mark stays one small line in a corner.</p></td>
+<td width="50%" valign="top"><img src="docs/android.jpg" alt="The booth on an Android tablet and on two phones" width="100%"><h3>On Android too</h3><p>Open www.ajsolutions.it/booth in Chrome on an Android tablet or phone and press Install. GoPro cameras work with one USB cable on a Mac and on Windows.</p></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="docs/session.jpg" alt="Two phones with the page of a session: the photo strip, the GIF and the single shots" width="100%"><h3>One QR code for the whole session</h3><p>The print, the GIF and every single shot open on the phone of the guest, each with its own Save button, or all at once.</p></td>
 <td width="50%" valign="top"><img src="docs/gallery.jpg" alt="The gallery of an event in the browser and on a phone" width="100%"><h3>Every event in your own account</h3><p>A&amp;J Foto Moments keeps every event and every session, with a gallery for your clients and a slideshow for any TV. It comes with the licence, and it is open in the free trial too.</p></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="docs/props-to-print.jpg" alt="Pages with photo booth props: glasses, a top hat, a crown, speech bubbles and signs" width="100%"><h3>Props, ready to print</h3><p>More than 500 photo booth props in 96 bundles, for weddings, birthdays, baptisms, church, Christmas and many more. Print them on A4 or A3, or save them as PDF or PNG.</p></td>
+<td width="50%" valign="top"><img src="docs/nine-languages.jpg" alt="Speech bubbles that say Best day ever in nine languages" width="100%"><h3>In nine languages</h3><p>555 sayings in English, German, French, Italian, Spanish, Finnish, Tagalog, Korean and Japanese. Or write your own words on any sign.</p></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><img src="docs/pose.jpg" alt="The capture screen with a large sketch of a pose and one line that says how to do it" width="100%"><h3>The pose guide</h3><p>Before each photo the booth shows a sketch of a pose, with its name and one line that says how to do it. There are 167 poses for one person, for two, for friends, for big groups and for families.</p></td>
@@ -28,15 +37,11 @@ Photo booth software for Mac, Windows and the iPad by A&J Solutions, made in Zü
 </tr>
 <tr>
 <td width="50%" valign="top"><img src="docs/look.jpg" alt="The countdown with an arrow at the top of the screen and the words Look here" width="100%"><h3>Look here</h3><p>During the countdown an arrow points to the camera, so every guest looks into the lens and not at the screen.</p></td>
-<td width="50%" valign="top"><img src="docs/looks.jpg" alt="The Welcome screen in nine of the ready made looks" width="100%"><h3>67 ready made looks</h3><p>One tap changes the colours, the font, the background and the print, with looks for every kind of event, from weddings to church nights.</p></td>
-</tr>
-<tr>
 <td width="50%" valign="top"><img src="docs/print.jpg" alt="The Sharing screen with the finished photo coming out of a slot like a print" width="100%"><h3>The photo comes out like a print</h3><p>On the Sharing screen the finished photo slides out of a slot, the way a print leaves the printer.</p></td>
-<td width="50%" valign="top"><img src="docs/prints.jpg" alt="A photo strip and a photo with its raffle number, made by the booth" width="100%"><h3>Prints and photo strips</h3><p>Single photos, strips and grids in layouts you design, starting from a library of 357 designs.</p></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="docs/settings.jpg" alt="The settings of the booth: tabs with small drawings, boxes with titles, switches, and a preview beside them" width="100%"><h3>Settings that are easy to read</h3><p>Every tab has a small drawing, every box has a title and what can be on or off is a switch, with a preview beside them. Dark or light, whatever the colours of the event are.</p></td>
-<td width="50%" valign="top"><img src="docs/sample.jpg" alt="Choose your fun, with three friends in an evening garden as the sample picture" width="100%"><h3>Samples that look real</h3><p>Without a camera, and in every preview, the booth shows three friends in an evening garden. They change their pose after each photo, so a sample strip looks like a real one.</p></td>
+<td width="50%" valign="top"><img src="docs/prints.jpg" alt="Two photo strips, an invitation with an oval photo and a Christmas photo with its raffle number" width="100%"><h3>Prints and photo strips</h3><p>Single photos, strips and pages with several photos. Use a design as it is, or move, resize and recolour every part of it.</p></td>
+<td width="50%" valign="top"><img src="docs/settings.jpg" alt="The settings of the booth with the ready made looks sorted by kind of event" width="100%"><h3>Settings that are easy to read</h3><p>Every tab has a small drawing, every box has a title and what can be on or off is a switch, with a preview beside them.</p></td>
 </tr>
 </table>
 
@@ -46,12 +51,13 @@ Photo booth software for Mac, Windows and the iPad by A&J Solutions, made in Zü
 
 | Your device | Download |
 | --- | --- |
-| Windows and Surface | [AJ Photobooth Setup 3.11.0.exe](https://www.ajsolutions.it/downloads/AJ%20Photobooth%20Setup%203.11.0.exe) |
-| Mac with an Apple chip (M1 or newer) | [AJ Photobooth 3.11.0 Mac Apple Silicon.dmg](https://www.ajsolutions.it/downloads/AJ%20Photobooth%203.11.0%20Mac%20Apple%20Silicon.dmg) |
-| Mac with an Intel chip | [AJ Photobooth 3.11.0 Mac Intel.dmg](https://www.ajsolutions.it/downloads/AJ%20Photobooth%203.11.0%20Mac%20Intel.dmg) |
+| Windows and Surface | [AJ Photobooth Setup 3.13.0.exe](https://www.ajsolutions.it/downloads/AJ%20Photobooth%20Setup%203.13.0.exe) |
+| Mac with an Apple chip (M1 or newer) | [AJ Photobooth 3.13.0 Mac Apple Silicon.dmg](https://www.ajsolutions.it/downloads/AJ%20Photobooth%203.13.0%20Mac%20Apple%20Silicon.dmg) |
+| Mac with an Intel chip | [AJ Photobooth 3.13.0 Mac Intel.dmg](https://www.ajsolutions.it/downloads/AJ%20Photobooth%203.13.0%20Mac%20Intel.dmg) |
 | iPad and iPhone | Nothing to install: open [www.ajsolutions.it/booth](https://www.ajsolutions.it/booth) in Safari |
+| Android tablet and phone | Nothing to download: open [www.ajsolutions.it/booth](https://www.ajsolutions.it/booth) in Chrome and press Install |
 
-**The licence** is € 150 a year (CHF 145) or € 30 each month (CHF 28), cancel anytime, for 2 booths. It opens every feature and comes with online sharing by A&J Foto Moments. The order is on [www.ajsolutions.it/photo-booth.html](https://www.ajsolutions.it/photo-booth.html).
+**The licence** is € 150 a year (CHF 145) or € 30 each month (CHF 28), cancel anytime, for 2 booths. The order is on [www.ajsolutions.it/photo-booth.html](https://www.ajsolutions.it/photo-booth.html). Pay with the email of your A&J Foto Moments account and sign the booth in: the licence comes to the booth by itself.
 
 **Questions?** info@ajsolutions.it, or WhatsApp +39 393 134 0212 (Italy) and +41 76 686 28 85 (Switzerland).
 
@@ -59,4 +65,4 @@ Photo booth software for Mac, Windows and the iPad by A&J Solutions, made in Zü
 
 © 2026 A&J Solutions. All rights reserved. A&J Photobooth is not open source. Its code, its design, its texts, its pictures and its films are protected by copyright. Nobody may copy, change, rebuild or resell them without our written permission. The full rules are in the [Terms and Conditions Agreement](https://www.ajsolutions.it/photo-booth-terms.html).
 
-<sub>The guests in the pictures were made with AI; they are not real people. The pose sketches and the artwork of the looks were generated with AI for this booth.</sub>
+<sub>The guests in the pictures were made with AI; they are not real people. The pose sketches and the artwork of the looks and designs were generated with AI for this booth.</sub>
