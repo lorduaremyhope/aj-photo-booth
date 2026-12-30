@@ -28,7 +28,7 @@ Photo booth software for Mac, Windows, iPad and Android by A&J Solutions, made i
 <td width="50%" valign="top"><img src="docs/gallery.jpg" alt="The gallery of an event in the browser and on a phone" width="100%"><h3>Every event in your own account</h3><p>A&amp;J Foto Moments keeps every event and every session, with a gallery for your clients and a slideshow for any TV. It comes with the licence, and it is open in the free trial too.</p></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="docs/props-to-print.jpg" alt="Pages with photo booth props: glasses, a top hat, a crown, speech bubbles and signs" width="100%"><h3>Props, ready to print</h3><p>More than 500 photo booth props in 96 bundles, for weddings, birthdays, baptisms, church, Christmas and many more. Print them on A4 or A3, or save them as PDF or PNG.</p></td>
+<td width="50%" valign="top"><img src="docs/props-to-print.jpg" alt="Pages with photo booth props: glasses, a top hat, a crown, speech bubbles and signs" width="100%"><h3>Props, ready to print</h3><p>More than 500 photo booth props in 96 bundles, for weddings, birthdays, baptisms, church, Christmas and many more. Print them on A4 or A3, or save them as PDF or PNG. Four bundles are open in the free trial, all of them with the licence.</p></td>
 <td width="50%" valign="top"><img src="docs/nine-languages.jpg" alt="Speech bubbles that say Best day ever in nine languages" width="100%"><h3>In nine languages</h3><p>555 sayings in English, German, French, Italian, Spanish, Finnish, Tagalog, Korean and Japanese. Or write your own words on any sign.</p></td>
 </tr>
 <tr>
@@ -47,13 +47,13 @@ Photo booth software for Mac, Windows, iPad and Android by A&J Solutions, made i
 
 ## Get it
 
-**Free for 14 days, with every feature open.** No card needed.
+**Free for 14 days, with every feature open.** No card needed. Of the props to print, four bundles are open in the trial and all 96 with the licence.
 
 | Your device | Download |
 | --- | --- |
-| Windows and Surface | [AJ Photobooth Setup 3.13.0.exe](https://www.ajsolutions.it/downloads/AJ%20Photobooth%20Setup%203.13.0.exe) |
-| Mac with an Apple chip (M1 or newer) | [AJ Photobooth 3.13.0 Mac Apple Silicon.dmg](https://www.ajsolutions.it/downloads/AJ%20Photobooth%203.13.0%20Mac%20Apple%20Silicon.dmg) |
-| Mac with an Intel chip | [AJ Photobooth 3.13.0 Mac Intel.dmg](https://www.ajsolutions.it/downloads/AJ%20Photobooth%203.13.0%20Mac%20Intel.dmg) |
+| Windows and Surface | [AJ Photobooth Setup 3.13.1.exe](https://www.ajsolutions.it/downloads/AJ%20Photobooth%20Setup%203.13.1.exe) |
+| Mac with an Apple chip (M1 or newer) | [AJ Photobooth 3.13.1 Mac Apple Silicon.dmg](https://www.ajsolutions.it/downloads/AJ%20Photobooth%203.13.1%20Mac%20Apple%20Silicon.dmg) |
+| Mac with an Intel chip | [AJ Photobooth 3.13.1 Mac Intel.dmg](https://www.ajsolutions.it/downloads/AJ%20Photobooth%203.13.1%20Mac%20Intel.dmg) |
 | iPad and iPhone | Nothing to install: open [www.ajsolutions.it/booth](https://www.ajsolutions.it/booth) in Safari |
 | Android tablet and phone | Nothing to download: open [www.ajsolutions.it/booth](https://www.ajsolutions.it/booth) in Chrome and press Install |
 
