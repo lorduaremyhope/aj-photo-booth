@@ -51,9 +51,9 @@ Photo booth software for Mac, Windows, iPad and Android by A&J Solutions, made i
 
 | Your device | Download |
 | --- | --- |
-| Windows and Surface | [AJ Photobooth Setup 3.13.1.exe](https://www.ajsolutions.it/downloads/AJ%20Photobooth%20Setup%203.13.1.exe) |
-| Mac with an Apple chip (M1 or newer) | [AJ Photobooth 3.13.1 Mac Apple Silicon.dmg](https://www.ajsolutions.it/downloads/AJ%20Photobooth%203.13.1%20Mac%20Apple%20Silicon.dmg) |
-| Mac with an Intel chip | [AJ Photobooth 3.13.1 Mac Intel.dmg](https://www.ajsolutions.it/downloads/AJ%20Photobooth%203.13.1%20Mac%20Intel.dmg) |
+| Windows and Surface | [AJ Photobooth Setup 3.13.2.exe](https://www.ajsolutions.it/downloads/AJ%20Photobooth%20Setup%203.13.2.exe) |
+| Mac with an Apple chip (M1 or newer) | [AJ Photobooth 3.13.2 Mac Apple Silicon.dmg](https://www.ajsolutions.it/downloads/AJ%20Photobooth%203.13.2%20Mac%20Apple%20Silicon.dmg) |
+| Mac with an Intel chip | [AJ Photobooth 3.13.2 Mac Intel.dmg](https://www.ajsolutions.it/downloads/AJ%20Photobooth%203.13.2%20Mac%20Intel.dmg) |
 | iPad and iPhone | Nothing to install: open [www.ajsolutions.it/booth](https://www.ajsolutions.it/booth) in Safari |
 | Android tablet and phone | Nothing to download: open [www.ajsolutions.it/booth](https://www.ajsolutions.it/booth) in Chrome and press Install |
 
